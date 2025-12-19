@@ -1,0 +1,386 @@
+ExeStack: 
+( ( a->Ref (String ) ) | ( new( a, hello ) | ( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( a->Ref (String ) )
+( new( a, hello ) | ( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( a->Ref (String ) )
+( new( a, hello ) | ( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( a, hello ) | ( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) ) )
+
+SymTable: 
+a->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( a, hello ) | ( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) ) )
+
+SymTable: 
+a->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( a, hello )
+( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) )
+
+SymTable: 
+a->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( a, hello )
+( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) )
+
+SymTable: 
+a->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( ( b->Ref (String ) ) | ( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( b->Ref (String ) )
+( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( b->Ref (String ) )
+( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( b, hola ) | ( new( a, bonjour ) | ( print( a ) | print( b ) ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( b, hola )
+( new( a, bonjour ) | ( print( a ) | print( b ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( b, hola )
+( new( a, bonjour ) | ( print( a ) | print( b ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (0,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( a, bonjour ) | ( print( a ) | print( b ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+2->hola
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( a, bonjour ) | ( print( a ) | print( b ) ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+2->hola
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( a, bonjour )
+( print( a ) | print( b ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+2->hola
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( a, bonjour )
+( print( a ) | print( b ) )
+
+SymTable: 
+a->RefValue (1,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+2->hola
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( print( a ) | print( b ) )
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->hello
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( print( a ) | print( b ) )
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( a )
+print( b )
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( a )
+print( b )
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( b )
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+RefValue (3,String )
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( b )
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+RefValue (3,String )
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+RefValue (3,String )
+RefValue (2,String )
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+
+SymTable: 
+a->RefValue (3,String )
+b->RefValue (2,String )
+
+Out: 
+RefValue (3,String )
+RefValue (2,String )
+
+FileTable:
+
+Heap:
+2->hola
+3->bonjour
+--------------------------------------------------------------------------------------------------------------------------------------------

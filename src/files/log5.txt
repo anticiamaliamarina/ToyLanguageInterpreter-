@@ -1,0 +1,445 @@
+Program State ID: 5
+ExeStack_5
+( ( a->Int ) | ( a=3+6 | ( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) ) ) )
+
+SymTable: 
+5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+( a->Int )
+( a=3+6 | ( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) ) )
+
+SymTable: 
+5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+( a->Int )
+( a=3+6 | ( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) ) )
+
+SymTable: 
+5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+( a->Int )
+( a=3+6 | ( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) ) )
+
+SymTable: 
+5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+( a->Int )
+( a=3+6 | ( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) ) )
+
+SymTable: 
+5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+a=3+6
+( ( b->Int ) | ( b=10 | ( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) ) ) )
+
+SymTable: 
+5
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 5
+ExeStack_5
+b=10
+( ( result->String ) | ( if (b==a) then (result=yes!) else (result=no! ) | print( result ) ) )
+
+SymTable: 
+5
+a->9
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------

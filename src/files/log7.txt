@@ -1,0 +1,290 @@
+ExeStack: 
+( ( v->Ref (Int ) ) | ( new( v, 20 ) | ( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( v->Ref (Int ) )
+( new( v, 20 ) | ( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( v->Ref (Int ) )
+( new( v, 20 ) | ( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( v, 20 ) | ( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) ) )
+
+SymTable: 
+v->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( v, 20 ) | ( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) ) )
+
+SymTable: 
+v->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( v, 20 )
+( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) )
+
+SymTable: 
+v->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( v, 20 )
+( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) )
+
+SymTable: 
+v->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) )
+
+SymTable: 
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( ( a->Ref (Ref (Int ) ) ) | ( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) ) )
+
+SymTable: 
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( a->Ref (Ref (Int ) ) )
+( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) )
+
+SymTable: 
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( a->Ref (Ref (Int ) ) )
+( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) )
+
+SymTable: 
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) )
+
+SymTable: 
+a->RefValue (0,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( a, v ) | ( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) ) )
+
+SymTable: 
+a->RefValue (0,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( a, v )
+( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) )
+
+SymTable: 
+a->RefValue (0,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( a, v )
+( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) )
+
+SymTable: 
+a->RefValue (0,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) )
+
+SymTable: 
+a->RefValue (2,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+2->RefValue (1,Int )
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( new( v, 30 ) | print( readHeap( readHeap( a ) ) ) )
+
+SymTable: 
+a->RefValue (2,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+2->RefValue (1,Int )
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( v, 30 )
+print( readHeap( readHeap( a ) ) )
+
+SymTable: 
+a->RefValue (2,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+2->RefValue (1,Int )
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+new( v, 30 )
+print( readHeap( readHeap( a ) ) )
+
+SymTable: 
+a->RefValue (2,Ref (Int ) )
+v->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+2->RefValue (1,Int )
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( readHeap( readHeap( a ) ) )
+
+SymTable: 
+a->RefValue (2,Ref (Int ) )
+v->RefValue (3,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+2->RefValue (1,Int )
+3->30
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( readHeap( readHeap( a ) ) )
+
+SymTable: 
+a->RefValue (2,Ref (Int ) )
+v->RefValue (3,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+2->RefValue (1,Int )
+3->30
+--------------------------------------------------------------------------------------------------------------------------------------------
